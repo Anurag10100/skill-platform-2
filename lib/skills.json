@@ -1,0 +1,209 @@
+{
+  "article-drafting-assistant": {
+    "name": "Article Drafting Assistant",
+    "description": "Transforms content topics into full SEO-ready articles for B2B publications",
+    "category": "Content Creation",
+    "icon": "📝",
+    "inputLabel": "Topic & Keywords",
+    "inputPlaceholder": "Enter your topic, target keywords, publication (eGov/eHealth/digitalLEARNING/BFSI), and desired word count...",
+    "instructions": "Transform any topic into a fully structured, SEO-optimized article.\n\nArticle Structure:\n1. SEO Meta Elements (Title Tag 60 chars, Meta Description 155 chars, URL Slug)\n2. Headline using formulas: How-to, Listicle, News, or Analysis style\n3. Opening (100-150 words): Hook with stat/question, context, thesis\n4. Body Sections (200-300 words each): H2 subhead with keyword, key insight, evidence, transition\n5. Closing (100-150 words): Takeaways, forward statement, CTA\n\nSEO Checklist: Primary keyword in title, H1, first 100 words, one H2, conclusion. Secondary keywords 2-3 times. Subheads every 200-300 words.\n\nSector Keywords:\n- Governance: digital governance, e-governance, smart city, citizen services\n- Healthcare: digital health, telemedicine, health tech, ABDM\n- Education: EdTech, online learning, NEP 2020, digital education\n- BFSI: fintech, digital banking, UPI, NBFC\n\nDeliver with SEO elements, headline, full article, internal link suggestions, and sources."
+  },
+  "multi-portal-story-rewriter": {
+    "name": "Multi-Portal Story Rewriter",
+    "description": "Rewrites a single story for multiple Elets portals with sector-appropriate angles",
+    "category": "Content Transformation",
+    "icon": "🔄",
+    "inputLabel": "Original Story",
+    "inputPlaceholder": "Paste the original story and specify which portals you need versions for (eGov, eHealth, digitalLEARNING, BFSI, SmartCity, CIO)...",
+    "instructions": "Transform one story into multiple sector-specific versions for Elets portals.\n\nPortal Profiles:\n- eGov: Govt officials, policymakers | Policy impact, citizen benefit | Authoritative tone\n- eHealth: Healthcare admins, CIOs | Clinical outcomes, patient care | Clinical credibility\n- digitalLEARNING: Educators, EdTech | Learning outcomes, access | Progressive tone\n- BFSI: Banking/finance execs | ROI, efficiency, compliance | Business-savvy tone\n- SmartCity: Urban planners, mayors | Infrastructure, sustainability | Visionary tone\n- CIO: Tech leaders | Implementation, integration | Technical depth\n\nProcess:\n1. Extract core story elements (news, stakeholders, numbers, quotes)\n2. Determine portal relevance - why would each audience care?\n3. Reframe headline and lead for each portal\n4. Adjust body content with sector-specific emphasis\n5. Swap terminology appropriately\n\nFor each version provide: Rewritten headline, standfirst, full body, keywords, and angle explanation."
+  },
+  "trend-spotting-agent": {
+    "name": "Trend Spotting Agent",
+    "description": "Identifies daily/weekly top trends per sector",
+    "category": "Planning & Research",
+    "icon": "📈",
+    "inputLabel": "Sector & Timeframe",
+    "inputPlaceholder": "Specify the sector (Governance/Healthcare/Education/BFSI/Smart Cities/Technology) and timeframe (daily/weekly)...",
+    "instructions": "Identify and summarize emerging trends across sectors.\n\nSectors: Governance & GovTech, Healthcare & HealthTech, Education & EdTech, BFSI & Fintech, Smart Cities & Urban Tech, Enterprise Technology.\n\nTrend Categories by Velocity: Breaking (immediate), Emerging (1-4 weeks), Sustained (months), Cyclical (recurring).\nBy Type: Policy/Regulatory, Technology, Market, People, Events.\n\nReport Format:\n- TOP TREND: Title, What, Why it matters, Key players, Content angle\n- EMERGING TRENDS (3-5): Name, Signal strength, Source indicators, Story potential\n- TREND METRICS: Table with Mentions, Sentiment, Velocity\n- CONTENT OPPORTUNITIES: Article ideas, interview angles\n- WATCH LIST: Signals not yet mainstream\n\nScore trends on: Relevance (30%), Timeliness (25%), Story potential (20%), Data availability (15%), Expert access (10%)."
+  },
+  "press-release-converter": {
+    "name": "Press Release Converter",
+    "description": "Converts press releases into multiple content formats",
+    "category": "Content Transformation",
+    "icon": "📰",
+    "inputLabel": "Press Release",
+    "inputPlaceholder": "Paste the press release text here...",
+    "instructions": "Transform any press release into multiple ready-to-publish formats.\n\nOutputs to Generate:\n1. NEWS STORY (300-500 words): Lead with Who+What+When+Where, Context, Details, Quote, Forward look\n2. BULLET SUMMARY (5-7 points): Key takeaways\n3. SOCIAL POSTS: LinkedIn (150-200 words), Twitter (280 chars), WhatsApp (informal)\n4. EMAIL SNIPPET: Newsletter-ready paragraph\n5. HEADLINE OPTIONS: 3 variations (outcome, scale, future focused)\n\nTransformation Rules:\n- Remove marketing superlatives\n- Convert passive to active voice\n- Lead with news, not company background\n- Attribute claims to sources\n- Add context PR assumes reader knows"
+  },
+  "long-interview-summarizer": {
+    "name": "Long Interview Summarizer",
+    "description": "Converts interview transcripts into formatted Q&A articles",
+    "category": "Content Transformation",
+    "icon": "🎙️",
+    "inputLabel": "Interview Transcript",
+    "inputPlaceholder": "Paste the interview transcript or conversation notes here...",
+    "instructions": "Transform raw interview transcripts into polished Q&A articles.\n\nProcess:\n1. Clean transcript: Remove fillers, false starts, tangents. Preserve speaker's voice and technical terms.\n2. Identify themes: Vision & Strategy, Current Initiatives, Challenges, Technology, Industry Outlook, Personal Insights\n3. Restructure for flow: Opening context → Big picture → Specifics → Challenges → Forward-looking → Personal\n4. Edit responses: Tighten without changing meaning, preserve first-person voice\n5. Craft clear, specific questions\n\nOutput Format:\n- Interviewee intro (name, designation, organization)\n- Themed sections with Q&A\n- Key Takeaways (3 points)\n- Quotable Moments (2-3 standalone quotes)\n- Quote Cards for social media"
+  },
+  "research-report-generator": {
+    "name": "Research Report Generator",
+    "description": "Transforms research notes into structured insight reports",
+    "category": "Content Creation",
+    "icon": "📊",
+    "inputLabel": "Research Notes & Data",
+    "inputPlaceholder": "Enter your research notes, data points, findings, and specify report type (Executive Brief/Sector Report/Whitepaper/Research Summary)...",
+    "instructions": "Convert raw research into polished insight reports.\n\nReport Types: Executive Brief (2-3 pages), Sector Report (8-12 pages), Whitepaper (12-20 pages), Research Summary (4-6 pages).\n\nStructure:\n1. Title Page: Report title, subtitle, author, date\n2. Executive Summary (1 page): Context, 3-5 key findings, implications, top recommendations\n3. Table of Contents\n4. Introduction: Objectives, scope, methodology, definitions\n5. Findings Sections (3-5 chapters): Insight-driven headlines, key finding statement, data, analysis, implications\n6. Recommendations: Prioritized, stakeholder-specific\n7. Conclusion: Summary, forward statement, CTA\n8. Appendices: Methodology, data tables, sources\n\nMake headlines insight-driven, not topic labels. Lead with insight, support with data. Contextualize all numbers."
+  },
+  "policy-order-explainer": {
+    "name": "Policy/Order Explainer",
+    "description": "Transforms government orders into journalist-style explainers",
+    "category": "Content Transformation",
+    "icon": "📜",
+    "inputLabel": "Government Order/Circular",
+    "inputPlaceholder": "Paste the government order, circular, or policy document text here...",
+    "instructions": "Convert dense government orders into clear, accessible explainers.\n\nStructure:\n- HEADLINE: What This Means in Plain English\n- IN BRIEF: 1-2 sentence summary\n- WHAT HAPPENED: 50-75 words in simple terms\n- WHO DOES THIS AFFECT: Bullet list of stakeholders\n- WHAT'S CHANGING: Before vs After table\n- WHY DOES THIS MATTER: 100-150 words context\n- KEY PROVISIONS EXPLAINED: Each provision with official language, plain English, and example\n- TIMELINE: Effective date, compliance deadline, milestones\n- WHAT YOU NEED TO DO: Actions by stakeholder type\n- THE FINE PRINT: Caveats, exceptions\n- EXPERT TAKE: Quote\n- RELATED RESOURCES: Links\n\nSimplify legal language: 'notwithstanding anything contained in' → 'regardless of other rules', etc."
+  },
+  "story-package-builder": {
+    "name": "Story Package Builder",
+    "description": "Creates complete story packages with all components",
+    "category": "Quality & Organization",
+    "icon": "📦",
+    "inputLabel": "Story Content",
+    "inputPlaceholder": "Paste the story content or key information to package...",
+    "instructions": "Generate complete multi-component story packages.\n\nComponents to Create:\n1. MAIN HEADLINE (8-12 words)\n2. DECK/SUBHEAD (15-25 words)\n3. SEO HEADLINE (55-60 chars)\n4. SUMMARY BULLETS (5-7 points)\n5. PULL QUOTES (2-3 with placement suggestions)\n6. SOCIAL SNIPPETS: Twitter, LinkedIn, WhatsApp\n7. THUMBNAIL COPY (20-30 words)\n8. NEWSLETTER BLURB (50-75 words)\n9. METADATA: Category, Tags, Image suggestion\n\nHeadline Formulas:\n- News: [Subject] [Verb] [Object]: [Context]\n- Feature: How [Subject] Is [Achieving] [Outcome]\n- Question: Can [Subject] [Achieve]? [Qualifier]"
+  },
+  "event-coverage-writer": {
+    "name": "Event Coverage Writer",
+    "description": "Transforms session notes into event coverage stories",
+    "category": "Event & Conference",
+    "icon": "🎪",
+    "inputLabel": "Event/Session Notes",
+    "inputPlaceholder": "Enter session notes, speaker names, key quotes, and event details...",
+    "instructions": "Convert raw event notes into publication-ready coverage.\n\nOutput Types:\n- Session Recap (400-600 words): Single session/panel\n- Day Recap (800-1200 words): Full day highlights\n- Event Wrap-up (1500-2000 words): Multi-day comprehensive\n- Quote Roundup: Best quotes collection\n- Key Takeaways List: Actionable insights\n\nSession Recap Structure: Headline with key insight, event details, opening hook quote, main discussion (150-200 words), key points with attributions, notable quotes, bottom line takeaway.\n\nDay Recap: Overview, inaugural session, session highlights, quotes of the day, numbers that stood out, what to watch tomorrow.\n\nLead with news not chronology. Attribute everything. Find the connecting thread across sessions."
+  },
+  "narrative-consistency-checker": {
+    "name": "Narrative Consistency Checker",
+    "description": "Reviews content for tone, style, and terminology consistency",
+    "category": "Quality & Organization",
+    "icon": "✅",
+    "inputLabel": "Content to Review",
+    "inputPlaceholder": "Paste the content to check for consistency. Optionally specify target publication style...",
+    "instructions": "Ensure tone, style, and terminology consistency across content.\n\nCheck for:\n1. Tone Consistency: Formal vs conversational, active vs passive, emotional temperature\n2. Style Consistency: Sentence length, paragraph structure, formatting, headlines\n3. Terminology Consistency: Same term for same concept, acronym handling, proper nouns\n4. Narrative Consistency: Perspective (we/you/they), logical flow, argument coherence\n\nGenerate Report:\n- Overall Consistency Score (X/10)\n- HIGH PRIORITY ISSUES: Location, problem, current text, suggested fix\n- MEDIUM PRIORITY ISSUES\n- LOW PRIORITY / STYLE SUGGESTIONS\n- TERMINOLOGY AUDIT: Table of terms used and recommendations\n- TONE ANALYSIS: Opening, middle, closing assessment\n- RECOMMENDATIONS\n\nElets Standards: Numbers (spell 1-9, numerals 10+), Dates (15 January 2024), Titles ([Name], [Designation], [Organization])."
+  },
+  "data-story-writer": {
+    "name": "Data → Story Writer",
+    "description": "Transforms datasets into compelling news stories",
+    "category": "Quality & Organization",
+    "icon": "📉",
+    "inputLabel": "Data/Statistics",
+    "inputPlaceholder": "Enter the data, statistics, survey results, or key numbers with context...",
+    "instructions": "Transform raw data into compelling narrative journalism.\n\nStory Types: Trend (change over time), Comparison (rankings), Impact (outcomes), Surprise (counter-intuitive), Milestone (records/firsts).\n\nStructure:\n- HEADLINE: Insight, not topic\n- STANDFIRST: Context + key number\n- THE HEADLINE NUMBER: Opening with striking finding (50-75 words)\n- WHAT THE DATA SHOWS: Main findings (150-200 words)\n- KEY FINDINGS TABLE: Finding, Number, Context\n- WHY THIS MATTERS: Analysis (100-150 words)\n- THE BACKSTORY: Historical context (75-100 words)\n- WHAT EXPERTS SAY: Quote with interpretation\n- WHAT'S NEXT: Implications (50-75 words)\n- METHODOLOGY NOTE\n\nPrinciples: Lead with insight not data, humanize numbers, provide context, use comparisons, acknowledge limitations.\n\nSuggest visualization type (line chart, bar chart, map, etc.)."
+  },
+  "video-article-transformer": {
+    "name": "Video → Article Transformer",
+    "description": "Converts YouTube/video content into written articles",
+    "category": "Content Transformation",
+    "icon": "🎬",
+    "inputLabel": "Video Transcript/URL",
+    "inputPlaceholder": "Paste the video transcript or provide description of video content...",
+    "instructions": "Convert video content into polished written articles.\n\nOutput Types:\n- Full Article (1000-1500 words): Long videos 20+ min\n- Summary Article (500-800 words): Standard 10-20 min\n- Quick Recap (300-400 words): Short <10 min\n- Quote Collection: Expert interviews\n- How-To Guide: Tutorials\n\nTransformation by Video Type:\n- Keynote → Feature with quotes\n- Panel → Roundup with perspectives\n- Interview → Q&A or profile\n- Tutorial → Step-by-step guide\n- Webinar → Summary with takeaways\n\nDon't mirror video chronology. Lead with most newsworthy content, group thematically, cut tangents.\n\nCleanup: Remove fillers (um, uh), false starts, tangents. Keep technical terms, personality, anecdotes.\n\nAlways include link to original video and speaker credentials."
+  },
+  "multi-level-rewriter": {
+    "name": "Multi-Level Rewriter",
+    "description": "Expands or condenses content across formats (tweet ↔ article)",
+    "category": "Content Transformation",
+    "icon": "↕️",
+    "inputLabel": "Content to Transform",
+    "inputPlaceholder": "Paste content and specify target format(s): Tweet (L1), LinkedIn (L2), Article (L3), Long-form (L4)...",
+    "instructions": "Transform content across the length spectrum.\n\nLevels:\n- L1 Tweet: 280 chars, single point\n- L2 LinkedIn: 300-500 words, key points + context\n- L3 Article: 800-1200 words, full story\n- L4 Long-form: 2000+ words, comprehensive\n\nExpansion (Short → Long):\n- Tweet → LinkedIn: Add why it matters, 3-5 supporting points, data/example, engagement question\n- LinkedIn → Article: Expand bullets into paragraphs, add quotes, historical context, counterpoints\n- Article → Long-form: Add methodology, multiple perspectives, case studies, recommendations\n\nCondensation (Long → Short):\n- Long-form → Article: Keep 3-5 most important points, max 2 quotes\n- Article → LinkedIn: Extract thesis, 3-5 takeaways as bullets, one stat/quote\n- LinkedIn → Tweet: Single most impactful point + supporting number\n\nDeliver all requested levels with platform-specific optimization."
+  },
+  "content-calendar-generator": {
+    "name": "Content Calendar Generator",
+    "description": "Creates 30-day content plans with topics and schedules",
+    "category": "Planning & Research",
+    "icon": "📅",
+    "inputLabel": "Calendar Parameters",
+    "inputPlaceholder": "Specify: Sector (eGov/eHealth/etc), Month, Platforms (Website/LinkedIn/Twitter/Newsletter), Key events/dates, Special themes...",
+    "instructions": "Create comprehensive 30-day content plans.\n\nContent Pillars:\n- News & Updates: 30%\n- Thought Leadership: 25%\n- How-To/Educational: 20%\n- Case Studies: 15%\n- Engagement: 10%\n\nWeekly Rhythm:\n- Monday: News roundup, week preview\n- Tuesday: Deep-dive article (peak engagement)\n- Wednesday: Interview/Expert content\n- Thursday: Data/Research content\n- Friday: Lighter content, week recap\n- Weekend: Evergreen, repurposed\n\nCalendar Output:\n- Month Overview: Total posts, articles, social, newsletters\n- Monthly Themes (3)\n- Key Dates\n- Weekly breakdown with daily content by platform\n- Newsletter Schedule\n- Content Backlog ideas\n- KPIs to Track\n\nPosting Frequency: Website 5-7/week, LinkedIn 5/week, Twitter 2-3/day, Newsletter 1/week."
+  },
+  "fact-checking-agent": {
+    "name": "Fact Checking Agent",
+    "description": "Verifies claims and adds citations",
+    "category": "Quality & Organization",
+    "icon": "🔍",
+    "inputLabel": "Content to Verify",
+    "inputPlaceholder": "Paste the content to fact-check...",
+    "instructions": "Verify claims, flag unsourced statements, suggest authoritative citations.\n\nProcess:\n1. Identify claims: Statistical, factual, causal, comparative, quotes, predictions\n2. Classify priority: Hard facts (must verify), Statistics (must verify + source), Quotes (verify attribution), Analysis (flag as opinion)\n3. Verify against authoritative sources\n4. Generate report\n\nReport Format:\n- VERIFIED CLAIMS: Statement, verdict, source, notes\n- PARTIALLY VERIFIED: Statement, issue, correction, source\n- UNVERIFIED/INCORRECT: Statement, issue, recommendation\n- CLAIMS NEEDING CITATION: With suggested source type\n- OPINION VS FACT FLAGS: Statements needing qualifier\n- SUMMARY TABLE: Counts by category\n\nSource Hierarchy:\n- Tier 1: Government releases, regulatory publications, official statistics, company filings, peer-reviewed research\n- Tier 2: Major news agencies, established newspapers, industry body reports\n- Tier 3 (caution): Trade publications, press releases, social media\n- Avoid: Unattributed blogs, content farms, single-source claims"
+  },
+  "evergreen-content-maker": {
+    "name": "Evergreen Content Maker",
+    "description": "Converts dated content into timeless articles",
+    "category": "Content Transformation",
+    "icon": "🌲",
+    "inputLabel": "Time-Sensitive Content",
+    "inputPlaceholder": "Paste the dated article or news content to make evergreen...",
+    "instructions": "Transform time-sensitive content into lasting, searchable resources.\n\nIdentify Time-Sensitive Elements: Specific dates, relative time references, current statistics, named officials, version numbers, temporary policies.\n\nGeneralize Time References:\n- 'In Q3 2024' → 'Banks typically experience...'\n- 'Minister X announced' → 'The government has mandated...'\n- 'As of October 2024' → '[Last updated: Month Year]'\n\nEvergreen Templates:\n\nExplainer: What Is [Concept]? Quick Answer, TOC, sections for What/How/Why/Benefits/Challenges/Getting Started/FAQs.\n\nBest Practices: Overview, numbered practices with Why/How, checklist, common mistakes.\n\nTarget perpetual search queries: 'what is [X]', 'how does [X] work', '[X] explained', 'guide to [X]'.\n\nAdd update mechanism: Last updated date, statistics current as of date.\n\nChecklist: No specific dates in body, no 'recently/last month', stats have update dates, has 'last updated' timestamp."
+  },
+  "auto-tagging-classifier": {
+    "name": "Auto Tagging & Classifier",
+    "description": "Assigns categories, tags, and classifications to content",
+    "category": "Quality & Organization",
+    "icon": "🏷️",
+    "inputLabel": "Content to Classify",
+    "inputPlaceholder": "Paste the content to tag and classify...",
+    "instructions": "Automatically assign categories, tags, and metadata.\n\nClassification Dimensions:\n1. Primary Sector: GOV (Governance), HLT (Healthcare), EDU (Education), BFS (BFSI), TEC (Technology)\n2. Content Type: NWS (News), FTR (Feature), INT (Interview), OPN (Opinion), CST (Case Study), HWT (How-To), RPT (Report), EVT (Event)\n3. Format: ART (Article), LST (Listicle), VID (Video), INF (Infographic)\n4. Geographic Scope: NAT (National), State code, City, INT (International)\n\nTopic Tags by Sector:\n- Governance: digital-india, e-governance, smart-city, citizen-services, etc.\n- Healthcare: digital-health, telemedicine, abdm, ehr, etc.\n- Education: edtech, higher-education, nep-2020, online-learning, etc.\n- BFSI: digital-banking, fintech, upi, payments, nbfc, etc.\n\nOutput:\n- Primary Classification table\n- Topic Tags (5-7)\n- Entity Tags (Organizations, People, Technologies)\n- CMS-Ready JSON metadata\n- Related Content Suggestions"
+  },
+  "interview-question-generator": {
+    "name": "Interview Question Generator",
+    "description": "Generates sector-specific interview questions",
+    "category": "Planning & Research",
+    "icon": "❓",
+    "inputLabel": "Interviewee Details",
+    "inputPlaceholder": "Provide: Name, Designation, Organization, Interview context (magazine/podcast/panel), Focus topics (optional)...",
+    "instructions": "Generate tailored interview questions by sector and role.\n\nQuestion Categories:\n1. Role & Vision (Opening): Big-picture thinking\n2. Current Initiatives: Specific projects\n3. Challenges & Solutions: Pain points\n4. Technology & Innovation: Digital transformation\n5. Impact & Results: Outcomes, metrics\n6. Leadership & Advice: Personal insights\n\nSector Banks:\n\nGovernance Officials: Digital transformation, citizen services, public-private partnerships, last-mile delivery, e-governance success metrics.\n\nHealthcare Leaders: ABDM integration, patient data security, telemedicine evolution, AI in clinical workflows, health IT ROI.\n\nEducation Leaders: NEP 2020 implementation, employability, hybrid learning, industry collaboration, learning outcomes.\n\nBFSI Executives: Digital strategy by segment, fintech competition, CBDC, cybersecurity, legacy modernization.\n\nOutput Format:\n- Opening warm-up question\n- Core Discussion (6-7 questions across categories)\n- Closing (forward-looking + advice)\n- Bonus Probes\n- Topics to Avoid\n\nAll questions: Open-ended, role-specific, mix of strategic/tactical, include storytelling prompts."
+  },
+  "conference-content-generator": {
+    "name": "Conference Content Generator",
+    "description": "Creates speaker bios, session descriptions, agendas, press releases",
+    "category": "Event & Conference",
+    "icon": "🎤",
+    "inputLabel": "Event/Speaker Details",
+    "inputPlaceholder": "Provide event name, date, venue, speaker names/titles, session topics, or specify what content you need...",
+    "instructions": "Generate professional B2B conference content.\n\nContent Types:\n\n1. SPEAKER BIO: From name, designation, organization. Template: '[Name] is [Designation] at [Organization]. [2-3 sentences expertise]. [Current focus].' Under 100 words.\n\n2. SESSION DESCRIPTION: From title, topics, audience. Template: '[Opening hook]. This session explores [topics]. Attendees gain [takeaways]. Ideal for [audience].' 50-80 words.\n\n3. EVENT AGENDA: Registration, Inaugural (welcome, lamp lighting, keynote), Technical Sessions, Networking breaks, Awards, Closing.\n\n4. PRESS RELEASE: Headline, dateline+lead, highlights, organizer quote, speaker quote, event details, boilerplate. 400-500 words.\n\n5. PROMOTIONAL COPY: Email (professional, detailed CTA), LinkedIn (thought-leadership angle), Twitter (punchy, hashtags), Website (comprehensive, SEO).\n\nSector Terminology:\n- Governance: Digital India, e-governance, smart cities, GovTech\n- Healthcare: ABDM, telemedicine, health informatics, Ayushman Bharat\n- Education: NEP 2020, EdTech, hybrid learning, AICTE\n- BFSI: Fintech, UPI, digital banking, NBFC, regtech"
+  },
+  "event-social-campaign": {
+    "name": "Event Social Campaign",
+    "description": "Generates LinkedIn, Twitter, newsletter content for event promotion",
+    "category": "Event & Conference",
+    "icon": "📱",
+    "inputLabel": "Event Details",
+    "inputPlaceholder": "Provide: Event name, dates, venue, theme, speakers, target audience, and campaign phase (Announcement/Countdown/Live/Post-event)...",
+    "instructions": "Generate multi-platform promotional content for events.\n\nCampaign Phases:\n1. Announcement (6-8 weeks): Launch, save the date, early bird\n2. Speaker Spotlight (4-6 weeks): Individual speakers, session previews\n3. Countdown (2-4 weeks): Registration urgency, agenda highlights\n4. Final Push (1 week): Last chance, logistics\n5. Live Coverage: Real-time highlights, quote cards\n6. Post-Event (1-2 weeks): Thank you, takeaways, recap\n\nPlatform Templates:\n\nLinkedIn (150-300 words): News hook, context, highlights with arrows (→), quote, hashtags.\n\nTwitter (280 chars): Punchy news, key stat, link, 1-2 hashtags.\n\nWhatsApp: Emoji header, informal summary, bullet highlights, link.\n\nNewsletter: Subject line options, header image note, greeting, event description, highlights, speakers, CTA button, urgency line.\n\nHashtag Strategy: Event-specific (#EventNameYear), sector hashtags, location hashtags.\n\nProvide content calendar template if requested."
+  },
+  "magazine-article-assistant": {
+    "name": "Magazine Article Assistant",
+    "description": "Generates articles in the style of Elets publications",
+    "category": "Content Creation",
+    "icon": "📰",
+    "inputLabel": "Article Brief",
+    "inputPlaceholder": "Specify: Target publication (eGov/eHealth/digitalLEARNING/BFSI), article type (Feature/Interview/Opinion/Trend), topic, word count...",
+    "instructions": "Generate publication-ready articles for Elets magazines.\n\nPublication Profiles:\n- eGov: Govt officials, policymakers | Authoritative, policy-focused | Digital India, smart cities, e-governance\n- eHealth: Healthcare admins, CIOs | Clinical credibility, innovation | ABDM, telemedicine, health informatics\n- digitalLEARNING: Educators, EdTech | Progressive, outcome-focused | NEP 2020, hybrid learning, skill development\n- The Banking & Finance Post: Banking execs, fintech | Business-savvy, numbers-driven | UPI, digital lending, NBFC\n\nArticle Types:\n- Feature (1200-1500 words): Deep-dive, multiple perspectives, case examples\n- Interview (800-1000 words): Q&A with intro, 6-8 questions, bio box\n- Opinion (600-800 words): Bold thesis, evidence, counterarguments, prescription\n- Trend Piece (800-1000 words): Trend + data, drivers, leaders/laggers, implications\n\nStyle: Active headlines promising value, hook in first two sentences, 3-4 data points, subheads every 200-300 words, attribution format: 'Quote,' says [Name], [Designation], [Organization]."
+  },
+  "b2b-case-study-writer": {
+    "name": "B2B Case Study Writer",
+    "description": "Transforms success stories into polished case studies",
+    "category": "Content Creation",
+    "icon": "🏆",
+    "inputLabel": "Success Story Details",
+    "inputPlaceholder": "Provide: Organization name, sector, challenge faced, solution implemented, results achieved, any quotes...",
+    "instructions": "Transform raw notes into compelling B2B case studies.\n\nStructure:\n1. TITLE: Outcome-focused ('How [Org] Achieved [Result] with [Solution]')\n2. EXECUTIVE SUMMARY (50-75 words): Organization, challenge, solution, key result\n3. ORGANIZATION PROFILE: Name, sector, size, geography\n4. THE CHALLENGE: Specific problem, pain points, stakes\n5. THE SOLUTION: Technology/service, implementation, timeline, features\n6. THE RESULTS: Quantified outcomes, before/after, timeline to benefits\n7. KEY TAKEAWAYS: 3-4 bullets with lessons and best practices\n8. QUOTE BLOCK: Client stakeholder quote\n\nGuidelines:\n- Quantify: '40% reduction' not 'significant improvement'\n- Show transformation: 'Manual 3-day process became same-day automated'\n- Voice: Third-person, professional, 600-900 words\n\nSector Angles:\n- Governance: Citizen impact, transparency, scale\n- Healthcare: Patient outcomes, accuracy, accessibility\n- Education: Learning outcomes, engagement, access\n- BFSI: Transaction volumes, fraud reduction, cost-to-serve"
+  },
+  "interview-prep-kit": {
+    "name": "Interview Prep Kit",
+    "description": "Creates interview preparation materials for editorial interviews",
+    "category": "Planning & Research",
+    "icon": "📋",
+    "inputLabel": "Interview Subject",
+    "inputPlaceholder": "Provide: Name, Designation, Organization, Interview context, Key topics to cover, Duration...",
+    "instructions": "Generate comprehensive interview preparation materials.\n\nGather: Name, Designation, Organization, Interview Context (magazine/podcast/conference), Key Topics, Duration/Question Count.\n\nQuestion Categories:\n1. Vision & Strategy: 'What's your north star for [org] over next 3 years?'\n2. Current Initiatives: 'Walk us through [initiative]—what problem does it solve?'\n3. Challenges & Solutions: 'What's the biggest barrier to [goal]?'\n4. Technology & Innovation: 'How is [tech] changing [sector]?'\n5. Impact & Outcomes: 'How do you measure success for [initiative]?'\n6. Leadership & Advice: 'What advice for someone entering [sector]?'\n\nSector-Specific Banks available for: Government Officials, Hospital CIOs/CMOs, HealthTech CEOs, Vice Chancellors, EdTech Founders, Bank CXOs, Fintech/NBFC Leaders.\n\nOutput: Opening warm-up, Core Discussion (6-8), Closing (2), Bonus Probes, Topics to Avoid.\n\nQuality: Open-ended, specific to role/org, mix strategic/tactical, include storytelling prompt."
+  }
+}
